@@ -1,0 +1,151 @@
+.howSection {
+  padding: clamp(60px, 10vw, 120px) 20px;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: clamp(40px, 8vw, 80px);
+}
+
+.header h1 {
+  /* Fluid font: 36px on mobile to 80px on large screens */
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 500;
+  line-height: 1.1;
+  color: rgba(42, 42, 42, 1);
+  margin: 0;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: -5%;
+  text-align: center;
+}
+
+.highlight {
+  color: rgba(186, 186, 186, 1) !important;
+}
+
+.stepsWrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stepsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding-bottom: 100px;
+}
+
+/*  */
+.stepCard {
+  width: 100%;
+  min-height: clamp(400px, 75vh, 600px);
+  border-radius: clamp(24px, 4vw, 40px);
+  padding: 40px 20px 80px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: sticky;
+  transition: transform 0.3s ease-out;
+  margin-bottom: -50px;
+  scroll-margin-top: 100px;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 5vw, 50px);
+}
+
+.stepNumber {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.stepTitle {
+  font-size: clamp(26px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 24px;
+}
+
+.stepDescription {
+  font-size: clamp(16px, 1.2vw, 20px);
+  line-height: 1.5;
+  opacity: 0.9;
+  max-width: 500px;
+}
+
+.imageContent {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.stepImage {
+  border-radius: 20px;
+  object-fit: contain;
+  /* Prevents cropping on mobile */
+  width: 100%;
+  height: auto;
+  max-height: 350px;
+}
+
+.footer {
+  margin-top: 40px;
+}
+
+.waitlistButton {
+  background-color: rgba(29, 45, 45, 1);
+  color: #ffffff;
+  border: none;
+  padding: 18px 40px;
+  border-radius: 10px;
+  /* Modern pill shape */
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 5%;
+  text-transform: uppercase;
+}
+
+.waitlistButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Tablet / Desktop Layout Switch */
+@media (min-width: 1024px) {
+  .cardContent {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .textContent {
+    flex: 1.2;
+  }
+
+  .imageContent {
+    flex: 0.8;
+  }
+
+  .stepCard {
+    padding: 57px 42px 104px 77px;
+  }
+
+  .footer {
+    margin-top: 80px;
+  }
+}

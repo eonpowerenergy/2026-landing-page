@@ -1,0 +1,148 @@
+/* [project]/src/components/solutions/Solution.module.css [app-client] (css) */
+.Solution-module__0Oemha__solutionSection {
+  background-color: #fff;
+  padding: clamp(60px, 10vw, 120px) 20px;
+}
+
+.Solution-module__0Oemha__solutionContainer {
+  flex-direction: column;
+  gap: 100px;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.Solution-module__0Oemha__solutionLeft {
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+  gap: 40px;
+  display: flex;
+}
+
+.Solution-module__0Oemha__solutionHeader h2 {
+  letter-spacing: -.04em;
+  color: #2a2a2a;
+  margin: 0;
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.Solution-module__0Oemha__solutionHeaderGray {
+  color: #bababa !important;
+}
+
+.Solution-module__0Oemha__accordionContainer {
+  flex-direction: column;
+  margin-top: clamp(24px, 4vw, 48px);
+  display: flex;
+}
+
+.Solution-module__0Oemha__accordionItem {
+  border-top: 1px solid #dadada;
+  border-bottom: 1px solid #dadada;
+  padding: clamp(20px, 3vw, 32px) 0;
+  transition: all 10s;
+  position: relative;
+}
+
+.Solution-module__0Oemha__accordionItem:before {
+  content: "";
+  z-index: 2;
+  background-color: #02dd71;
+  width: 0;
+  height: 3px;
+  position: absolute;
+  top: -1px;
+  left: 0;
+}
+
+.Solution-module__0Oemha__accordionItemActive:before {
+  animation: 10s linear forwards Solution-module__0Oemha__progress;
+}
+
+@keyframes Solution-module__0Oemha__progress {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}
+
+.Solution-module__0Oemha__accordionHeader {
+  cursor: pointer;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+
+.Solution-module__0Oemha__accordionTitle {
+  align-items: center;
+  gap: 12px;
+}
+
+.Solution-module__0Oemha__accordionIcon {
+  margin-bottom: 10px;
+}
+
+.Solution-module__0Oemha__accordionTitle h3 {
+  color: #676767;
+  margin: 0;
+  font-size: clamp(18px, 2vw, 24px);
+  font-weight: 700;
+  line-height: 1.4;
+  transition: color .8s;
+}
+
+.Solution-module__0Oemha__accordionItemActive .Solution-module__0Oemha__accordionTitle h3 {
+  color: #2a2a2a;
+}
+
+.Solution-module__0Oemha__accordionContent {
+  opacity: 0;
+  max-height: 0;
+  transition: max-height .5s cubic-bezier(.4, 0, .2, 1), opacity .4s;
+  overflow: hidden;
+}
+
+.Solution-module__0Oemha__accordionContentActive {
+  opacity: 1;
+  max-height: 200px;
+  padding-top: 16px;
+}
+
+.Solution-module__0Oemha__accordionContent p {
+  color: #676767;
+  max-width: 600px;
+  margin: 0;
+  font-size: clamp(16px, 1.5vw, 18px);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.Solution-module__0Oemha__solutionRight {
+  flex: 1;
+  display: flex;
+}
+
+.Solution-module__0Oemha__imageContainer {
+  border-radius: 20px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.Solution-module__0Oemha__solutionImage {
+  object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+  .Solution-module__0Oemha__solutionContainer {
+    flex-direction: row;
+  }
+}
+
+/*# sourceMappingURL=src_components_solutions_Solution_module_css_bad6b30c._.single.css.map*/

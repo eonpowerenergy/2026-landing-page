@@ -1,0 +1,118 @@
+.footer {
+  padding: 0 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.ctaBanner {
+  background: linear-gradient(90deg, #b5f1b6 0%, #cdf7cf 50%, #98e89a 100%);
+  /* Fallback gradient */
+  background-image: url("/images/ready_to_bring.svg");
+  /* Using the likely asset if available behavior matches */
+  background-size: cover;
+  background-position: center;
+  border-radius: 40px;
+  padding: 80px 60px;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaContent {
+  max-width: 600px;
+  position: relative;
+  z-index: 2;
+}
+
+.ctaTitle {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #1d2d2d;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+}
+
+.ctaDescription {
+  font-size: 18px;
+  color: #4a5568;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.ctaButton {
+  background-color: #0f3d3e;
+  /* Dark green from design */
+  color: #ffffff;
+  border: none;
+  padding: 18px 32px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+.footerLinks {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  color: #718096;
+  font-size: 14px;
+}
+
+.legalLinks {
+  display: flex;
+  gap: 40px;
+}
+
+.link {
+  color: #0f3d3e;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Tablet / Desktop Styles */
+@media (max-width: 768px) {
+  .ctaBanner {
+    padding: 60px 24px;
+    min-height: auto;
+  }
+
+  .ctaTitle {
+    font-size: 32px;
+  }
+
+  .footerLinks {
+    flex-direction: column-reverse;
+    gap: 24px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .legalLinks {
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .link {
+    font-size: 10px;
+  }
+}

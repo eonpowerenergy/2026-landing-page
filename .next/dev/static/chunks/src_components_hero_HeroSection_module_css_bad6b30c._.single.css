@@ -1,0 +1,256 @@
+/* [project]/src/components/hero/HeroSection.module.css [app-client] (css) */
+.HeroSection-module__fYnnSG__heroSection {
+  background-image: url("/images/hero_image.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  align-items: flex-end;
+  height: 77vh;
+  padding: 40px 20px 100px;
+  display: flex;
+  position: relative;
+}
+
+.HeroSection-module__fYnnSG__heroSection:before {
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(#0000 0%, #000000d9 70%, #000000f2 100%);
+  height: 60%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.HeroSection-module__fYnnSG__heroContent {
+  z-index: 1;
+  width: 100%;
+  position: relative;
+}
+
+.HeroSection-module__fYnnSG__heroContent h2 {
+  letter-spacing: -.03em;
+  color: #fff;
+  text-shadow: 0 2px 8px #0000004d;
+  margin-bottom: 32px;
+  font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  font-size: 42px;
+  font-weight: 450;
+  line-height: 95%;
+}
+
+.HeroSection-module__fYnnSG__heroFooter {
+  z-index: 10;
+  text-align: center;
+  background-color: #02dd71;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 20px;
+  display: flex;
+}
+
+.HeroSection-module__fYnnSG__heroFooter p:first-child {
+  letter-spacing: 0%;
+  color: #1d2d2d;
+  margin: 0;
+  font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 140%;
+}
+
+.HeroSection-module__fYnnSG__heroFooter p:last-child {
+  letter-spacing: 0%;
+  color: #1d2d2d;
+  margin: 0;
+  font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 140%;
+}
+
+.HeroSection-module__fYnnSG__heroButtons {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  display: flex;
+}
+
+.HeroSection-module__fYnnSG__heroDivider {
+  display: none;
+}
+
+.HeroSection-module__fYnnSG__heroButtons button {
+  cursor: pointer;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: #1d2d2d;
+  background-color: #fff;
+  border: none;
+  border-radius: 10px;
+  gap: 10px;
+  width: 100%;
+  max-width: 185px;
+  height: 54px;
+  padding: 20px 22px;
+  font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 100%;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.HeroSection-module__fYnnSG__heroBottomText {
+  max-width: 195px;
+}
+
+.HeroSection-module__fYnnSG__heroBottomText p {
+  letter-spacing: 0%;
+  color: #fff;
+  margin: 0;
+  font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 140%;
+}
+
+.HeroSection-module__fYnnSG__heroBottomText span {
+  letter-spacing: 0%;
+  font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 140%;
+}
+
+@media (max-width: 375px) {
+  .HeroSection-module__fYnnSG__heroContent h2 {
+    font-size: 36px;
+  }
+
+  .HeroSection-module__fYnnSG__heroSection {
+    padding: 30px 16px 24px;
+  }
+}
+
+@media (min-width: 640px) {
+  .HeroSection-module__fYnnSG__heroSection {
+    height: 90vh;
+    padding-bottom: 150px;
+  }
+
+  .HeroSection-module__fYnnSG__heroContent h2 {
+    letter-spacing: -.04em;
+    margin-bottom: 40px;
+    font-size: 56px;
+    line-height: 92%;
+  }
+
+  .HeroSection-module__fYnnSG__heroButtons {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .HeroSection-module__fYnnSG__heroButtons button {
+    max-width: 185px;
+  }
+
+  .HeroSection-module__fYnnSG__heroBottomText {
+    max-width: 195px;
+  }
+
+  .HeroSection-module__fYnnSG__heroBottomText p, .HeroSection-module__fYnnSG__heroBottomText span {
+    font-size: 16px;
+  }
+
+  .HeroSection-module__fYnnSG__heroDivider {
+    border: 1px solid #ffffff4d;
+    width: 54px;
+    height: 0;
+    display: block;
+    transform: rotate(90deg);
+  }
+
+  .HeroSection-module__fYnnSG__heroFooter {
+    flex-direction: row;
+    gap: 8px;
+    padding: 35px 20px;
+  }
+
+  .HeroSection-module__fYnnSG__heroFooter p:first-child, .HeroSection-module__fYnnSG__heroFooter p:last-child {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .HeroSection-module__fYnnSG__heroSection {
+    background-position: top;
+    height: 100vh;
+    padding: 10px 100px 150px;
+  }
+
+  .HeroSection-module__fYnnSG__heroContent {
+    max-width: 900px;
+  }
+
+  .HeroSection-module__fYnnSG__heroContent h2 {
+    letter-spacing: -.05em;
+    margin-bottom: 64px;
+    font-size: 72px;
+    line-height: 90%;
+  }
+
+  .HeroSection-module__fYnnSG__heroButtons {
+    gap: 36px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .HeroSection-module__fYnnSG__heroContent h2 {
+    letter-spacing: -.05em;
+    text-shadow: none;
+    margin-bottom: 64px;
+    font-family: Avenir Next Cyr, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif;
+    font-size: 104px;
+    font-weight: 450;
+    line-height: 90%;
+  }
+
+  .HeroSection-module__fYnnSG__heroContent {
+    max-width: 900px;
+  }
+
+  .HeroSection-module__fYnnSG__heroFooter {
+    padding: 35px 10px;
+  }
+
+  .HeroSection-module__fYnnSG__heroFooter p:first-child, .HeroSection-module__fYnnSG__heroFooter p:last-child {
+    letter-spacing: -.02em;
+    font-size: 18px;
+    line-height: 110%;
+  }
+
+  .HeroSection-module__fYnnSG__heroFooter p:first-child {
+    font-weight: 450;
+  }
+
+  .HeroSection-module__fYnnSG__heroFooter p:last-child {
+    font-weight: 750;
+  }
+}
+
+@media (min-width: 1440px) {
+  .HeroSection-module__fYnnSG__heroContent h2 {
+    max-width: 1000px;
+    margin-bottom: 64px;
+    font-size: 120px;
+  }
+
+  .HeroSection-module__fYnnSG__heroSection {
+    padding-bottom: 150px;
+  }
+}
+
+/*# sourceMappingURL=src_components_hero_HeroSection_module_css_bad6b30c._.single.css.map*/

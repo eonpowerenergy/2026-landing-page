@@ -1,0 +1,147 @@
+/* [project]/src/components/how/HowItWorks.module.css [app-client] (css) */
+.HowItWorks-module__Q0T1YW__howSection {
+  background-color: #fff;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(60px, 10vw, 120px) 20px;
+  display: flex;
+}
+
+.HowItWorks-module__Q0T1YW__header {
+  text-align: center;
+  margin-bottom: clamp(40px, 8vw, 80px);
+}
+
+.HowItWorks-module__Q0T1YW__header h1 {
+  color: #2a2a2a;
+  letter-spacing: -5%;
+  text-align: center;
+  margin: 0;
+  font-size: clamp(36px, 6vw, 64px);
+  font-weight: 700;
+  line-height: 120%;
+}
+
+.HowItWorks-module__Q0T1YW__highlight {
+  color: #bababa !important;
+}
+
+.HowItWorks-module__Q0T1YW__stepsWrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.HowItWorks-module__Q0T1YW__stepsContainer {
+  flex-direction: column;
+  gap: 0;
+  padding-bottom: 100px;
+  display: flex;
+  position: relative;
+}
+
+.HowItWorks-module__Q0T1YW__stepCard {
+  border-radius: clamp(24px, 4vw, 40px);
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  min-height: clamp(400px, 75vh, 600px);
+  margin-bottom: -50px;
+  padding: 40px 20px 80px;
+  scroll-margin-top: 100px;
+  transition: transform .3s ease-out;
+  display: flex;
+  position: sticky;
+}
+
+.HowItWorks-module__Q0T1YW__cardContent {
+  flex-direction: column;
+  gap: clamp(20px, 5vw, 50px);
+  display: flex;
+}
+
+.HowItWorks-module__Q0T1YW__stepNumber {
+  margin-bottom: 16px;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 600;
+  display: block;
+}
+
+.HowItWorks-module__Q0T1YW__stepTitle {
+  margin-bottom: 24px;
+  font-size: clamp(26px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.HowItWorks-module__Q0T1YW__stepDescription {
+  opacity: .9;
+  max-width: 500px;
+  font-size: clamp(16px, 1.2vw, 20px);
+  line-height: 1.5;
+}
+
+.HowItWorks-module__Q0T1YW__imageContent {
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.HowItWorks-module__Q0T1YW__stepImage {
+  object-fit: contain;
+  border-radius: 20px;
+  width: 100%;
+  height: auto;
+  max-height: 350px;
+}
+
+.HowItWorks-module__Q0T1YW__footer {
+  margin-top: 40px;
+}
+
+.HowItWorks-module__Q0T1YW__waitlistButton {
+  color: #fff;
+  letter-spacing: .05em;
+  cursor: pointer;
+  letter-spacing: 5%;
+  text-transform: uppercase;
+  background-color: #1d2d2d;
+  border: none;
+  border-radius: 10px;
+  padding: 18px 40px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 100%;
+  transition: all .3s;
+}
+
+.HowItWorks-module__Q0T1YW__waitlistButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px #0000001a;
+}
+
+@media (min-width: 1024px) {
+  .HowItWorks-module__Q0T1YW__cardContent {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .HowItWorks-module__Q0T1YW__textContent {
+    flex: 1.2;
+  }
+
+  .HowItWorks-module__Q0T1YW__imageContent {
+    flex: .8;
+  }
+
+  .HowItWorks-module__Q0T1YW__stepCard {
+    padding: 57px 42px 104px 77px;
+  }
+
+  .HowItWorks-module__Q0T1YW__footer {
+    margin-top: 80px;
+  }
+}
+
+/*# sourceMappingURL=src_components_how_HowItWorks_module_css_bad6b30c._.single.css.map*/

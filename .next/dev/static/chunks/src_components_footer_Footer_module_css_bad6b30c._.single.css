@@ -1,0 +1,113 @@
+/* [project]/src/components/footer/Footer.module.css [app-client] (css) */
+.Footer-module__q7ZRWa__footer {
+  flex-direction: column;
+  gap: 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  display: flex;
+}
+
+.Footer-module__q7ZRWa__ctaBanner {
+  background: url("/images/ready_to_bring.svg") center / cover;
+  border-radius: 40px;
+  align-items: center;
+  min-height: 500px;
+  padding: 80px 60px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+
+.Footer-module__q7ZRWa__ctaContent {
+  z-index: 2;
+  max-width: 600px;
+  position: relative;
+}
+
+.Footer-module__q7ZRWa__ctaTitle {
+  color: #1d2d2d;
+  letter-spacing: -.02em;
+  margin-bottom: 24px;
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.Footer-module__q7ZRWa__ctaDescription {
+  color: #4a5568;
+  margin-bottom: 40px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.Footer-module__q7ZRWa__ctaButton {
+  color: #fff;
+  letter-spacing: .05em;
+  cursor: pointer;
+  text-transform: uppercase;
+  background-color: #0f3d3e;
+  border: none;
+  border-radius: 8px;
+  padding: 18px 32px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: transform .2s, opacity .2s;
+}
+
+.Footer-module__q7ZRWa__ctaButton:hover {
+  opacity: .9;
+  transform: translateY(-2px);
+}
+
+.Footer-module__q7ZRWa__footerLinks {
+  color: #718096;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 14px;
+  display: flex;
+}
+
+.Footer-module__q7ZRWa__legalLinks {
+  gap: 40px;
+  display: flex;
+}
+
+.Footer-module__q7ZRWa__link {
+  color: #0f3d3e;
+  text-underline-offset: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .Footer-module__q7ZRWa__ctaBanner {
+    min-height: auto;
+    padding: 60px 24px;
+  }
+
+  .Footer-module__q7ZRWa__ctaTitle {
+    font-size: 32px;
+  }
+
+  .Footer-module__q7ZRWa__footerLinks {
+    text-align: center;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .Footer-module__q7ZRWa__legalLinks {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .Footer-module__q7ZRWa__link {
+    font-size: 10px;
+  }
+}
+
+/*# sourceMappingURL=src_components_footer_Footer_module_css_bad6b30c._.single.css.map*/

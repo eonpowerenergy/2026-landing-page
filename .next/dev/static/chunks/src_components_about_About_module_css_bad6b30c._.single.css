@@ -1,0 +1,114 @@
+/* [project]/src/components/about/About.module.css [app-client] (css) */
+.About-module__RiCRTq__aboutContainer {
+  background-image: url("/images/hero_two.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  align-items: center;
+  min-height: 50vh;
+  padding: clamp(40px, 8vw, 100px) 20px;
+  display: flex;
+  position: relative;
+}
+
+.About-module__RiCRTq__aboutContainer:before {
+  content: "";
+  pointer-events: none;
+  background: linear-gradient(#fff 44.86%, #fff0 100%);
+  height: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.About-module__RiCRTq__aboutContent {
+  z-index: 1;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  position: relative;
+}
+
+.About-module__RiCRTq__aboutHeaderText {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(4px, 2vw, 20px);
+  display: flex;
+}
+
+.About-module__RiCRTq__wordGroup {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(4px, 1vw, 12px);
+  display: flex;
+}
+
+.About-module__RiCRTq__word {
+  letter-spacing: -.03em;
+  margin: 0;
+  font-size: clamp(16px, 4.5vw, 56px);
+  font-weight: 500;
+  line-height: 1.1;
+  transition: color .1s linear;
+  display: inline-block;
+}
+
+.About-module__RiCRTq__aboutSolar {
+  background-color: #2a2a2a;
+  border-radius: 100px;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(8px, 1.5vw, 16px);
+  height: clamp(40px, 6vw, 84px);
+  padding: 0 clamp(12px, 2vw, 32px);
+  display: inline-flex;
+  box-shadow: inset 0 0 20px #0000004d;
+}
+
+.About-module__RiCRTq__aboutSolar p {
+  margin: 0;
+  font-size: clamp(20px, 4.5vw, 56px);
+  color: #fff !important;
+}
+
+.About-module__RiCRTq__aboutSolar img {
+  width: clamp(20px, 3.5vw, 44px);
+  height: auto;
+}
+
+.About-module__RiCRTq__aboutText {
+  flex-direction: column;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+}
+
+.About-module__RiCRTq__aboutText p {
+  letter-spacing: -.02em;
+  text-align: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: clamp(8px, 1.5vw, 16px);
+  margin: 0;
+  font-size: clamp(16px, 3.8vw, 48px);
+  font-weight: 450;
+  line-height: 1.2;
+  display: flex;
+}
+
+.About-module__RiCRTq__aboutText .About-module__RiCRTq__word {
+  font-size: clamp(16px, 3.8vw, 48px);
+}
+
+@media (min-width: 768px) {
+  .About-module__RiCRTq__aboutContainer {
+    height: 90vh;
+  }
+}
+
+/*# sourceMappingURL=src_components_about_About_module_css_bad6b30c._.single.css.map*/
